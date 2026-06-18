@@ -1,0 +1,191 @@
+{
+  "id": "36ee731a-a645-4234-858f-288e232ac16e",
+  "name": "imba",
+  "game_version": null,
+  "created_by": "LionDSS",
+  "mods": [
+    {
+      "name": "Act 4: Final Ascent",
+      "version": "0.1.2e",
+      "source": null,
+      "hash": "8b47f856cf3ccfc31a2675c229db81d68481e05b4c3b2242cdb81054896e853d",
+      "files": [
+        "Act4FinalAscent\\Act4FinalAscent.dll",
+        "Act4FinalAscent\\Act4FinalAscent.json",
+        "Act4FinalAscent\\Act4FinalAscent.pck"
+      ],
+      "folder_name": "Act4FinalAscent",
+      "mod_id": "Act4FinalAscent",
+      "enabled": true,
+      "bundle_url": "https://github.com/LionDSS/sts2mm-profiles/releases/download/bundles/Act_4__Final_Ascent_v0.1.2e_3a3beefe.zip",
+      "bundle_sha256": "3a3beefe1bd42db80a9e32a4285f84dfda0092bd828b543271bdcf51bb2c6db4"
+    },
+    {
+      "name": "BaseLib",
+      "version": "v3.2.1",
+      "source": "nexus:slaythespire2/mods/103",
+      "hash": "33808be9f5d897a4f31da9d93f50fee3d7f25fa30d66fc0c0ed265d36b903ca5",
+      "files": [
+        "BaseLib\\BaseLib.dll",
+        "BaseLib\\BaseLib.json",
+        "BaseLib\\BaseLib.pck"
+      ],
+      "folder_name": "BaseLib",
+      "mod_id": "BaseLib",
+      "enabled": true,
+      "bundle_url": "https://github.com/LionDSS/sts2mm-profiles/releases/download/bundles/BaseLib_v3.2.1_a7df565a.zip",
+      "bundle_sha256": "a7df565a3fc2b5726652ebc266e0c27f972627c80c81455e4c6bf744d7a7900e"
+    },
+    {
+      "name": "Card Overhaul",
+      "version": "1.1.1",
+      "source": null,
+      "hash": "c75c04cbae99fa9161c5374858d938edee9810575bb29caa424bbee3b50a1376",
+      "files": [
+        "CardOverhaul\\CardOverhaul.dll",
+        "CardOverhaul\\CardOverhaul.json",
+        "CardOverhaul\\CardOverhaul.pck"
+      ],
+      "folder_name": "CardOverhaul",
+      "mod_id": "CardOverhaul",
+      "enabled": true,
+      "bundle_url": "https://github.com/LionDSS/sts2mm-profiles/releases/download/bundles/Card_Overhaul_v1.1.1_ae929c14.zip",
+      "bundle_sha256": "ae929c140a0dbe2edba23f018cc80f40a51811cdb4b63b33709c792d2465239d"
+    },
+    {
+      "name": "MoreCardRewards",
+      "version": "v1.5.0",
+      "source": null,
+      "hash": "1ef02be22d45210309898a73e6d6a134c748579eb38cf8db4f88af1d6edbd30f",
+      "files": [
+        "MoreCardRewards\\MoreCardRewards.dll",
+        "MoreCardRewards\\MoreCardRewards.json",
+        "MoreCardRewards\\MoreCardRewards.pck"
+      ],
+      "folder_name": "MoreCardRewards",
+      "mod_id": "MoreCardRewards",
+      "enabled": true,
+      "bundle_url": "https://github.com/LionDSS/sts2mm-profiles/releases/download/bundles/MoreCardRewards_v1.5.0_2252d1e6.zip",
+      "bundle_sha256": "2252d1e6839bfbbe6f1ab50551988d259f3144ce7e937827c4acc1afeba07171"
+    },
+    {
+      "name": "Multiplayer Save Slots",
+      "version": "0.2.2",
+      "source": "github:jadistanbelly/sts2-multiplayer-save-slots",
+      "hash": "789b4ff8a20fd749397c1566a8edcefb30e70de6ccf6069d643dc6c1a46af897",
+      "files": [
+        "MultiplayerSaveSlots\\MultiplayerSaveSlots.dll",
+        "MultiplayerSaveSlots\\MultiplayerSaveSlots.json"
+      ],
+      "folder_name": "MultiplayerSaveSlots",
+      "mod_id": "MultiplayerSaveSlots",
+      "enabled": true,
+      "bundle_url": "https://github.com/LionDSS/sts2mm-profiles/releases/download/bundles/Multiplayer_Save_Slots_v0.2.2_d193ce14.zip",
+      "bundle_sha256": "d193ce142745cf79538277e6e48173add55acbc53865fcd5a15373b8eac14df4"
+    },
+    {
+      "name": "RitsuLib",
+      "version": "0.4.24",
+      "source": "github:BAKAOLC/STS2-RitsuLib",
+      "hash": "ae743a545cac01e5ae506862401e0a48dc01a06d2c7e8fbed13427d97ceaa5ee",
+      "files": [
+        "STS2-RitsuLib\\compat-target.txt",
+        "STS2-RitsuLib\\mod_manifest.json",
+        "STS2-RitsuLib\\STS2-RitsuLib.dll",
+        "STS2-RitsuLib\\STS2-RitsuLib.pdb",
+        "STS2-RitsuLib\\STS2-RitsuLib.xml",
+        "STS2-RitsuLib\\viewer\\assets\\index.css",
+        "STS2-RitsuLib\\viewer\\assets\\index.js",
+        "STS2-RitsuLib\\viewer\\index.html"
+      ],
+      "folder_name": "STS2-RitsuLib",
+      "mod_id": "STS2-RitsuLib",
+      "enabled": true,
+      "bundle_url": "https://github.com/LionDSS/sts2mm-profiles/releases/download/bundles/RitsuLib_v0.4.24_821a0e90.zip",
+      "bundle_sha256": "821a0e90b8d34a1f3ab6a0eb6dd18e853e74277d82d7188ca3ab164da8284b57"
+    },
+    {
+      "name": "Spirecraft",
+      "version": "3.0.10",
+      "source": null,
+      "hash": "906180f22a7b963f009fe79d5171e61002f1547aaf3f461de01bb93dcf323bac",
+      "files": [
+        "Spirecraft\\Spirecraft.dll",
+        "Spirecraft\\Spirecraft.json",
+        "Spirecraft\\Spirecraft.pck"
+      ],
+      "folder_name": "Spirecraft",
+      "mod_id": "Spirecraft",
+      "enabled": true,
+      "bundle_url": "https://github.com/LionDSS/sts2mm-profiles/releases/download/bundles/Spirecraft_v3.0.10_c25dc8fa.zip",
+      "bundle_sha256": "c25dc8fa8d1a1dafc0d9cdc644079f7e695c39e7278105818a2924786c4119f9"
+    },
+    {
+      "name": "Unified Save Path",
+      "version": "1.0.0",
+      "source": null,
+      "hash": "08b7cbb36c7b48820e44c060d2dc6b6c49edbb945c7cb1e8f7a44866f7c650cc",
+      "files": [
+        "UnifiedSavePath\\UnifiedSavePath.dll",
+        "UnifiedSavePath\\UnifiedSavePath.json",
+        "UnifiedSavePath\\UnifiedSavePath.pck"
+      ],
+      "folder_name": "UnifiedSavePath",
+      "mod_id": "UnifiedSavePath",
+      "enabled": true,
+      "bundle_url": "https://github.com/LionDSS/sts2mm-profiles/releases/download/bundles/Unified_Save_Path_v1.0.0_3966fd23.zip",
+      "bundle_sha256": "3966fd23813432cd907271accde25b335e4f2821308078bf85876ce2595365a9"
+    },
+    {
+      "name": "Watcher",
+      "version": "1.4.17",
+      "source": null,
+      "hash": "e60ba1fccbc99a58c264ed0abd593913643169b5e320795163d3ab0b89d87384",
+      "files": [
+        "Watcher\\Watcher\\Watcher.dll",
+        "Watcher\\Watcher\\Watcher.json",
+        "Watcher\\Watcher\\Watcher.pck"
+      ],
+      "folder_name": "Watcher",
+      "mod_id": "Watcher",
+      "enabled": true,
+      "bundle_url": "https://github.com/LionDSS/sts2mm-profiles/releases/download/bundles/Watcher_v1.4.17_a76edd1f.zip",
+      "bundle_sha256": "a76edd1fceb897cf1327266d77609fd8bbbf12f2c449dc407faa7050c12b9f5f"
+    },
+    {
+      "name": "更多联机卡(MoreMultiplayerCard)",
+      "version": "1.05.3",
+      "source": null,
+      "hash": "a649bb6172acbe0cb0af86047119f1731fa8958bb76aaeb7c7b392809cb767cd",
+      "files": [
+        "MoreMultiplayerCard\\MoreMultiplayerCard.dll",
+        "MoreMultiplayerCard\\MoreMultiplayerCard.json",
+        "MoreMultiplayerCard\\MoreMultiplayerCard.pck"
+      ],
+      "folder_name": "MoreMultiplayerCard",
+      "mod_id": "MoreMultiplayerCard",
+      "enabled": true,
+      "bundle_url": "https://github.com/LionDSS/sts2mm-profiles/releases/download/bundles/MoreMultiplayerCard._v1.05.3_21036b8d.zip",
+      "bundle_sha256": "21036b8d6e0b0645066f69446191cfaef9880fc6ff83730a3aa6ce4521b6b0d1"
+    },
+    {
+      "name": "皮皮配置: ModConfig",
+      "version": "0.2.3",
+      "source": null,
+      "hash": "8447e852546eb29bd058d9c49c1def0ef09f312d3e7073c7c7cb1586a5edbf8f",
+      "files": [
+        "ModConfig\\ModConfig.dll",
+        "ModConfig\\ModConfig.json",
+        "ModConfig\\ModConfig.pck"
+      ],
+      "folder_name": "ModConfig",
+      "mod_id": "ModConfig",
+      "enabled": true,
+      "bundle_url": "https://github.com/LionDSS/sts2mm-profiles/releases/download/bundles/__ModConfig_v0.2.3_47ca1744.zip",
+      "bundle_sha256": "47ca174459da07b2f127a54056ea7f7a2c2d6f131e80bddd825fb4c871e0277a"
+    }
+  ],
+  "created_at": "2026-06-18T17:14:36.907963400Z",
+  "updated_at": "2026-06-18T17:14:38.145980200Z",
+  "public": false
+}
